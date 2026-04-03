@@ -1,0 +1,14 @@
+# Ignore everything in src - it's leaked source code
+src/
+
+# Ignore node_modules if any
+node_modules/
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
